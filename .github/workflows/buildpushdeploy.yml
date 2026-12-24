@@ -5,6 +5,9 @@ on:
     branches: main
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 env:
   #REGISTRY_NAME: <your-acr-registry>  # replace with your ACR name
   SSH_PORT: 22
