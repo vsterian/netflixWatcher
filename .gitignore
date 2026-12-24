@@ -5,3 +5,8 @@ dist/
 __pycache__/
 *.pyc
 *.pyo
+
+# Local OAuth credentials and cached authorization tokens
+credentials.json
+token.json
+token.pickle
